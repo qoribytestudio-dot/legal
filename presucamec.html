@@ -1,41 +1,184 @@
-# Política de privacidad de Presucamec — borrador
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de privacidad de Presucamec — borrador</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --border-color: #e2e8f0;
+      --accent-color: #0f172a;
+      --warn-bg: #fef3c7;
+      --warn-border: #f59e0b;
+      --warn-text: #92400e;
+      --code-bg: #f1f5f9;
+    }
 
-**No publicar todavía.** Este texto necesita el correo real de privacidad/contacto y una auditoría del AAB de lanzamiento. La app debe enlazar esta política desde Ajustes, y la página publicada debe tener una URL HTTPS pública, accesible sin cuenta.
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-**Última revisión del borrador:** 26 de diciembre de 2026  
-**Responsable:** [CONFIRMAR NOMBRE LEGAL DEL DESARROLLADOR]  
-**Contacto de privacidad:** [CONFIRMAR CORREO PÚBLICO]  
-**Aplicación:** Presucamec, aplicación independiente y no oficial.
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
 
-## Información que trata la aplicación
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: var(--card-bg);
+      padding: 2.5rem;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+      border: 1px solid var(--border-color);
+    }
 
-Presucamec no solicita crear una cuenta. El progreso de estudio, respuestas, favoritos, historial y preferencias se guardan localmente en la base de datos SQLite del dispositivo para mostrar las funciones de la aplicación. El usuario puede borrar esa información mediante las opciones del sistema para borrar datos o desinstalar la aplicación; esto elimina también el progreso local.
+    h1 {
+      font-size: 1.85rem;
+      color: var(--accent-color);
+      margin-bottom: 1.25rem;
+      line-height: 1.3;
+    }
 
-La app incluye enlaces que abren páginas externas, entre ellas fuentes oficiales, en el navegador del dispositivo. Al abrirlas, el navegador y el sitio externo aplican sus propias políticas de privacidad.
+    h2 {
+      font-size: 1.3rem;
+      color: var(--accent-color);
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border-color);
+    }
 
-## Publicidad y servicios de terceros
+    p {
+      margin-bottom: 1rem;
+      color: var(--text-main);
+    }
 
-La configuración actual de los perfiles `production` y `preview` desactiva los anuncios (`EXPO_PUBLIC_ADS_TEST=0`). Existe una integración opcional de Google Mobile Ads para banners de prueba, que no equivale a anuncios reales. Antes de habilitar publicidad en una versión distribuida se actualizará esta política y las declaraciones de Google Play para describir la información que el SDK pueda recopilar o compartir, los fines, el consentimiento y las opciones de privacidad.
+    ul {
+      margin-left: 1.5rem;
+      margin-bottom: 1rem;
+    }
 
-Esta sección debe cotejarse con el manifiesto, los SDK incluidos y la configuración exacta del AAB publicado. No declarar en Play Console que no se recopilan datos hasta completar esa comprobación.
+    li {
+      margin-bottom: 0.5rem;
+    }
 
-## Compartición, retención y seguridad
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background-color: var(--code-bg);
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
 
-El progreso local no se envía al servidor del proyecto. No hay sincronización de progreso ni cuentas en la versión descrita. El almacenamiento local se conserva hasta que la persona borre los datos o desinstale la app. Android puede administrar copias y almacenamiento conforme a sus propias funciones; la configuración de la app desactiva Android Auto Backup.
+    .draft-notice {
+      background-color: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 1rem 1.25rem;
+      border-radius: 6px;
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
 
-La app no pide datos personales para las funciones de estudio. La información guardada localmente está sujeta a la seguridad del dispositivo y del sistema operativo. Esta descripción debe revisarse si se añaden nuevas dependencias, servicios o funciones.
+    .meta-box {
+      background-color: var(--bg-color);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.75rem;
+      font-size: 0.95rem;
+    }
 
-## Personas menores de edad
+    .meta-box p {
+      margin-bottom: 0.35rem;
+    }
 
-La audiencia objetivo y el tratamiento aplicable a menores deben definirse antes de publicar. No se debe usar esta política como declaración de que la app está dirigida a niños. La ficha, clasificación de contenido y política deberán coincidir con las respuestas reales en Play Console.
+    .meta-box p:last-child {
+      margin-bottom: 0;
+    }
 
-## Cambios y consultas
+    .placeholder {
+      background-color: #fee2e2;
+      color: #991b1b;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
 
-Se publicará una fecha de vigencia al aprobar y publicar esta política. Para consultas sobre privacidad, escribir a **[CONFIRMAR CORREO PÚBLICO]**.
+    @media (max-width: 600px) {
+      main {
+        padding: 1.5rem 1.25rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de privacidad de Presucamec — borrador</h1>
 
-## Pendientes antes de publicación
+    <div class="draft-notice">
+      <strong>No publicar todavía.</strong> Este texto necesita el correo real de privacidad/contacto y una auditoría del AAB de lanzamiento. La app debe enlazar esta política desde Ajustes, y la página publicada debe tener una URL HTTPS pública, accesible sin cuenta.
+    </div>
 
-- Reemplazar los dos campos de titular y correo con datos que el desarrollador autorice a publicar.
-- Revisar el AAB final, sus permisos y todos los SDK; actualizar la sección de publicidad y Data safety según corresponda.
-- Confirmar la audiencia objetivo y las obligaciones locales aplicables.
-- Publicar como página web HTML HTTPS y enlazar la misma URL en Google Play y en Ajustes.
+    <div class="meta-box">
+      <p><strong>Última revisión del borrador:</strong> 26 de diciembre de 2026</p>
+      <p><strong>Responsable:</strong> <span class="placeholder">[CONFIRMAR NOMBRE LEGAL DEL DESARROLLADOR]</span></p>
+      <p><strong>Contacto de privacidad:</strong> <span class="placeholder">[CONFIRMAR CORREO PÚBLICO]</span></p>
+      <p><strong>Aplicación:</strong> Presucamec, aplicación independiente y no oficial.</p>
+    </div>
+
+    <section>
+      <h2>Información que trata la aplicación</h2>
+      <p>Presucamec no solicita crear una cuenta. El progreso de estudio, respuestas, favoritos, historial y preferencias se guardan localmente en la base de datos SQLite del dispositivo para mostrar las funciones de la aplicación.</p>
+      <p>El usuario puede borrar esa información mediante las opciones del sistema para borrar datos o desinstalar la aplicación; esto elimina también el progreso local.</p>
+      <p>La app incluye enlaces que abren páginas externas, entre ellas fuentes oficiales, en el navegador del dispositivo. Al abrirlas, el navegador y el sitio externo aplican sus propias políticas de privacidad.</p>
+    </section>
+
+    <section>
+      <h2>Publicidad y servicios de terceros</h2>
+      <p>La configuración actual de los perfiles <code>production</code> y <code>preview</code> desactiva los anuncios (<code>EXPO_PUBLIC_ADS_TEST=0</code>). Existe una integración opcional de Google Mobile Ads para banners de prueba, que no equivale a anuncios reales.</p>
+      <p>Antes de habilitar publicidad en una versión distribuida se actualizará esta política y las declaraciones de Google Play para describir la información que el SDK pueda recopilar o compartir, los fines, el consentimiento y las opciones de privacidad.</p>
+      <p>Esta sección debe cotejarse con el manifiesto, los SDK incluidos y la configuración exacta del AAB publicado. No declarar en Play Console que no se recopilan datos hasta completar esa comprobación.</p>
+    </section>
+
+    <section>
+      <h2>Compartición, retención y seguridad</h2>
+      <p>El progreso local no se envía al servidor del proyecto. No hay sincronización de progreso ni cuentas en la versión descrita. El almacenamiento local se conserva hasta que la persona borre los datos o desinstale la app. Android puede administrar copias y almacenamiento conforme a sus propias funciones; la configuración de la app desactiva Android Auto Backup.</p>
+      <p>La app no pide datos personales para las funciones de estudio. La información guardada localmente está sujeta a la seguridad del dispositivo y del sistema operativo. Esta descripción debe revisarse si se añaden nuevas dependencias, servicios o funciones.</p>
+    </section>
+
+    <section>
+      <h2>Personas menores de edad</h2>
+      <p>La audiencia objetivo y el tratamiento aplicable a menores deben definirse antes de publicar. No se debe usar esta política como declaración de que la app está dirigida a niños. La ficha, clasificación de contenido y política deberán coincidir con las respuestas reales en Play Console.</p>
+    </section>
+
+    <section>
+      <h2>Cambios y consultas</h2>
+      <p>Se publicará una fecha de vigencia al aprobar y publicar esta política. Para consultas sobre privacidad, escribir a <strong><span class="placeholder">[CONFIRMAR CORREO PÚBLICO]</span></strong>.</p>
+    </section>
+
+    <section>
+      <h2>Pendientes antes de publicación</h2>
+      <ul>
+        <li>Reemplazar los dos campos de titular y correo con datos que el desarrollador autorice a publicar.</li>
+        <li>Revisar el AAB final, sus permisos y todos los SDK; actualizar la sección de publicidad y Data safety según corresponda.</li>
+        <li>Confirmar la audiencia objetivo y las obligaciones locales aplicables.</li>
+        <li>Publicar como página web HTML HTTPS y enlazar la misma URL en Google Play y en Ajustes.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
