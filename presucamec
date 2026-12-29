@@ -1,0 +1,41 @@
+# Política de privacidad de Presucamec — borrador
+
+**No publicar todavía.** Este texto necesita el correo real de privacidad/contacto y una auditoría del AAB de lanzamiento. La app debe enlazar esta política desde Ajustes, y la página publicada debe tener una URL HTTPS pública, accesible sin cuenta.
+
+**Última revisión del borrador:** 26 de diciembre de 2026  
+**Responsable:** [CONFIRMAR NOMBRE LEGAL DEL DESARROLLADOR]  
+**Contacto de privacidad:** [CONFIRMAR CORREO PÚBLICO]  
+**Aplicación:** Presucamec, aplicación independiente y no oficial.
+
+## Información que trata la aplicación
+
+Presucamec no solicita crear una cuenta. El progreso de estudio, respuestas, favoritos, historial y preferencias se guardan localmente en la base de datos SQLite del dispositivo para mostrar las funciones de la aplicación. El usuario puede borrar esa información mediante las opciones del sistema para borrar datos o desinstalar la aplicación; esto elimina también el progreso local.
+
+La app incluye enlaces que abren páginas externas, entre ellas fuentes oficiales, en el navegador del dispositivo. Al abrirlas, el navegador y el sitio externo aplican sus propias políticas de privacidad.
+
+## Publicidad y servicios de terceros
+
+La configuración actual de los perfiles `production` y `preview` desactiva los anuncios (`EXPO_PUBLIC_ADS_TEST=0`). Existe una integración opcional de Google Mobile Ads para banners de prueba, que no equivale a anuncios reales. Antes de habilitar publicidad en una versión distribuida se actualizará esta política y las declaraciones de Google Play para describir la información que el SDK pueda recopilar o compartir, los fines, el consentimiento y las opciones de privacidad.
+
+Esta sección debe cotejarse con el manifiesto, los SDK incluidos y la configuración exacta del AAB publicado. No declarar en Play Console que no se recopilan datos hasta completar esa comprobación.
+
+## Compartición, retención y seguridad
+
+El progreso local no se envía al servidor del proyecto. No hay sincronización de progreso ni cuentas en la versión descrita. El almacenamiento local se conserva hasta que la persona borre los datos o desinstale la app. Android puede administrar copias y almacenamiento conforme a sus propias funciones; la configuración de la app desactiva Android Auto Backup.
+
+La app no pide datos personales para las funciones de estudio. La información guardada localmente está sujeta a la seguridad del dispositivo y del sistema operativo. Esta descripción debe revisarse si se añaden nuevas dependencias, servicios o funciones.
+
+## Personas menores de edad
+
+La audiencia objetivo y el tratamiento aplicable a menores deben definirse antes de publicar. No se debe usar esta política como declaración de que la app está dirigida a niños. La ficha, clasificación de contenido y política deberán coincidir con las respuestas reales en Play Console.
+
+## Cambios y consultas
+
+Se publicará una fecha de vigencia al aprobar y publicar esta política. Para consultas sobre privacidad, escribir a **[CONFIRMAR CORREO PÚBLICO]**.
+
+## Pendientes antes de publicación
+
+- Reemplazar los dos campos de titular y correo con datos que el desarrollador autorice a publicar.
+- Revisar el AAB final, sus permisos y todos los SDK; actualizar la sección de publicidad y Data safety según corresponda.
+- Confirmar la audiencia objetivo y las obligaciones locales aplicables.
+- Publicar como página web HTML HTTPS y enlazar la misma URL en Google Play y en Ajustes.
