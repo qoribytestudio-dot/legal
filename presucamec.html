@@ -80,6 +80,15 @@
       font-size: 0.9em;
     }
 
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
     .draft-notice {
       background-color: var(--warn-bg);
       border-left: 4px solid var(--warn-border);
@@ -107,14 +116,6 @@
       margin-bottom: 0;
     }
 
-    .placeholder {
-      background-color: #fee2e2;
-      color: #991b1b;
-      padding: 0.1rem 0.35rem;
-      border-radius: 4px;
-      font-weight: 600;
-    }
-
     @media (max-width: 600px) {
       main {
         padding: 1.5rem 1.25rem;
@@ -130,13 +131,11 @@
     <h1>Política de privacidad de Presucamec — borrador</h1>
 
     <div class="draft-notice">
-      <strong>No publicar todavía.</strong> Este texto necesita el correo real de privacidad/contacto y una auditoría del AAB de lanzamiento. La app debe enlazar esta política desde Ajustes, y la página publicada debe tener una URL HTTPS pública, accesible sin cuenta.
+      <strong>No publicar todavía.</strong> Este texto necesita una auditoría del AAB de lanzamiento. La app debe enlazar esta política desde Ajustes, y la página publicada debe tener una URL HTTPS pública, accesible sin cuenta.
     </div>
 
     <div class="meta-box">
       <p><strong>Última revisión del borrador:</strong> 26 de diciembre de 2026</p>
-      <p><strong>Responsable:</strong> <span class="placeholder">[CONFIRMAR NOMBRE LEGAL DEL DESARROLLADOR]</span></p>
-      <p><strong>Contacto de privacidad:</strong> <span class="placeholder">[CONFIRMAR CORREO PÚBLICO]</span></p>
       <p><strong>Aplicación:</strong> Presucamec, aplicación independiente y no oficial.</p>
     </div>
 
@@ -167,13 +166,12 @@
 
     <section>
       <h2>Cambios y consultas</h2>
-      <p>Se publicará una fecha de vigencia al aprobar y publicar esta política. Para consultas sobre privacidad, escribir a <strong><span class="placeholder">[CONFIRMAR CORREO PÚBLICO]</span></strong>.</p>
+      <p>Se publicará una fecha de vigencia al aprobar y publicar esta política. Para consultas sobre privacidad, escribir a <strong><a href="mailto:qoribytestudio@gmail.com">qoribytestudio@gmail.com</a></strong>.</p>
     </section>
 
     <section>
       <h2>Pendientes antes de publicación</h2>
       <ul>
-        <li>Reemplazar los dos campos de titular y correo con datos que el desarrollador autorice a publicar.</li>
         <li>Revisar el AAB final, sus permisos y todos los SDK; actualizar la sección de publicidad y Data safety según corresponda.</li>
         <li>Confirmar la audiencia objetivo y las obligaciones locales aplicables.</li>
         <li>Publicar como página web HTML HTTPS y enlazar la misma URL en Google Play y en Ajustes.</li>
